@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+xgboost
+joblib
+torch
+torchvision
+matplotlib
+jupyter
